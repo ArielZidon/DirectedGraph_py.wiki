@@ -6,4 +6,8 @@ Comparison of runtime in java and python in algorithms:
 
 # shortest puth
 
-![](https://github.com/ArielZidon/DirectedGraph_py/blob/main/wiki_images/README.md)
+https://github.com/ArielZidon/DirectedGraph_py/blob/main/wiki_images/short.png
+
+#TSP
+
+![](https://github.com/ArielZidon/DirectedGraph_py/blob/main/wiki_images/TSP.png)
