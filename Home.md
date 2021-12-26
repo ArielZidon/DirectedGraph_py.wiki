@@ -1,6 +1,6 @@
 Comparison of runtime in java and python in algorithms:
 
-All of the following results are in a matter of secondsץ
+All of the following results are in a matter of seconds.
 
 # Center
 
@@ -20,4 +20,4 @@ All of the following results are in a matter of secondsץ
 
 # save
 
-https://github.com/ArielZidon/DirectedGraph_py/blob/main/wiki_images/save.png
+![](https://github.com/ArielZidon/DirectedGraph_py/blob/main/wiki_images/save.png)
