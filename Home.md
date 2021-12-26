@@ -1,5 +1,7 @@
 Comparison of runtime in java and python in algorithms:
 
+All of the following results are in a matter of secondsץ
+
 # Center
 
 ![](https://github.com/ArielZidon/DirectedGraph_py/blob/main/wiki_images/center.png)
@@ -11,3 +13,11 @@ Comparison of runtime in java and python in algorithms:
 # TSP
 
 ![](https://github.com/ArielZidon/DirectedGraph_py/blob/main/wiki_images/TSP.png)
+
+# load
+
+![](https://github.com/ArielZidon/DirectedGraph_py/blob/main/wiki_images/load.png)
+
+# save
+
+https://github.com/ArielZidon/DirectedGraph_py/blob/main/wiki_images/save.png
